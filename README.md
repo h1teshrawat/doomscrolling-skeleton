@@ -170,10 +170,6 @@ Potential features to add:
 - Custom time-based blocking schedules
 - Integration with popular social media apps
 
-## License
-
-This project is provided as-is for personal use.
-
 ## Support
 
 If you encounter any issues:
@@ -181,6 +177,7 @@ If you encounter any issues:
 2. Verify all dependencies are installed correctly
 3. Ensure your webcam is working with other applications
 4. Check that all required files are in the correct directory
+
 
 
 FEEL FREE TO USE! <3
